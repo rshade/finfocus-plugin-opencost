@@ -1,5 +1,8 @@
 # FinFocus OpenCost plugin
 
+![FinFocus](assets/finfocus-logo-horizontal-light.svg#gh-light-mode-only)
+![FinFocus](assets/finfocus-logo-horizontal-dark.svg#gh-dark-mode-only)
+
 [![Test](https://github.com/rshade/finfocus-plugin-opencost/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/rshade/finfocus-plugin-opencost/actions/workflows/test.yml)
 
 `finfocus-plugin-opencost` is a FinFocus cost source named `opencost`.
