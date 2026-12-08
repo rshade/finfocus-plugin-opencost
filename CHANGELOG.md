@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.3.0](https://github.com/rshade/finfocus-plugin-opencost/compare/v0.2.0...v0.3.0) (2026-12-08)
+
+
+### Features
+
+* **server:** implement DryRun so finfocus plugin inspect works (OC-9.17) ([#151](https://github.com/rshade/finfocus-plugin-opencost/issues/151)) ([721fa1b](https://github.com/rshade/finfocus-plugin-opencost/commit/721fa1b561f693cf948833fe8154f0bf6e0f08af)), closes [#134](https://github.com/rshade/finfocus-plugin-opencost/issues/134)
+
+
+### Documentation
+
+* add the FinFocus logo to the README ([#170](https://github.com/rshade/finfocus-plugin-opencost/issues/170)) ([6b4fd3e](https://github.com/rshade/finfocus-plugin-opencost/commit/6b4fd3ec01358e4b35c38c0a0a4f017146004ab8))
+* **readme:** link FinFocus to finfocus.dev ([#173](https://github.com/rshade/finfocus-plugin-opencost/issues/173)) ([582b40f](https://github.com/rshade/finfocus-plugin-opencost/commit/582b40f2e3e913690b818f04a8d6ae0aba9ad2d7))
+
 ## [0.2.0](https://github.com/rshade/finfocus-plugin-opencost/compare/v0.1.2...v0.2.0) (2026-11-16)
 
 
